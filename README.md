@@ -83,7 +83,7 @@ popx-auth-ui/
 
 ```bash
 # Clone the repo
-git clone https://github.com/your-username/popx-auth-ui.git
+git clone  https://github.com/faizal399/PopX-assignment.git
 
 # Navigate to project
 cd popx-auth-ui
