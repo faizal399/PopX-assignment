@@ -1,0 +1,22 @@
+/* Outer background */
+body {
+  margin: 0;
+  background: #f7f8f9;
+  font-family: Arial, sans-serif;
+}
+
+.mobile-wrapper {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.mobile-container {
+  width: 100%;
+  max-width: 375px;
+  min-height: 100vh;
+  background: #f7f8f9;
+  padding: 20px;
+  box-sizing: border-box;
+}
